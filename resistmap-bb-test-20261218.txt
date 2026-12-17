@@ -1,0 +1,3 @@
+BUG BOUNTY TEST - DO NOT PUBLISH - PLEASE DELETE - 2026-12-18
+Controlled fetch test file owned by the researcher.
+Token: RESISTMAP-BB-TEST-20261218-c2bae7cc4d254252
